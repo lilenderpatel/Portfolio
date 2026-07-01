@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lilender Chinthala - Full Stack Developer. React.js, Node.js, Python, TypeScript.">
+  <meta name="author" content="Lilender Chinthala">
+  <title>Lilender Chinthala | Full Stack Developer</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header id="site-header">
+    <div class="container nav-container">
+      <a href="#hero" class="logo" id="logo-link">Lilender<span>.</span></a>
+      <div class="menu-toggle" id="mobile-menu-toggle" aria-label="Toggle Menu" role="button" tabindex="0">
+        <span></span><span></span><span></span>
+      </div>
+      <nav id="main-navigation">
+        <ul>
+          <li><a href="#about" class="nav-link" id="nav-about">About</a></li>
+          <li><a href="#projects" class="nav-link" id="nav-projects">Projects</a></li>
+          <li><a href="#skills" class="nav-link" id="nav-skills">Skills</a></li>
+          <li><a href="#contact" class="nav-link" id="nav-contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+    </div>
+  </header>
+  <div id="nav-overlay"></div>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero">
+      <canvas id="hero-canvas"></canvas>
+      <div class="container hero-layout">
+        <div class="hero-text fade-in">
+          <span class="badge"><span class="status-dot"></span> Open to work</span>
+          <h1>Hi, I'm Lilender Chinthala</h1>
+          <p class="subtitle">Full Stack Developer</p>
+          <p class="bio">I build scalable web applications, automation systems, and data pipelines using React, Node.js, Python, and TypeScript.</p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary" id="hero-btn-projects">View Projects <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="#contact" class="btn btn-outline" id="hero-btn-contact">Get in Touch</a>
+            <a href="assets/resume.pdf" download class="btn btn-outline" id="hero-btn-resume"><i class="fa-solid fa-download"></i> Resume</a>
+          </div>
+        </div>
+        <div class="hero-avatar fade-in">
+          <div class="avatar-orbit">
+            <span class="orbit-ring ring-1"></span>
+            <span class="orbit-ring ring-2"></span>
+            <span class="orbit-dot dot-1"></span>
+            <span class="orbit-dot dot-2"></span>
+            <img src="assets/images/avatar.jpg" alt="Lilender Chinthala" width="220" height="220" fetchpriority="high">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="container">
+        <h2 class="section-heading fade-in">About</h2>
+        <p class="section-sub fade-in">A bit about my background and journey so far.</p>
+        <div class="about-layout">
+          <div class="about-text fade-in">
+            <p>I'm a full-stack developer with 3.6+ years of experience at <strong>Vider Business Solutions</strong>, Hyderabad. I enjoy turning complex business problems into clean, maintainable software — from interactive React dashboards to automated data pipelines that save hours of manual work.</p>
+            <p>When I'm not coding, I'm exploring new tools, optimizing server performance, or looking for interesting freelance projects to collaborate on.</p>
+          </div>
+          <div class="about-details fade-in">
+            <div class="detail">
+              <span class="detail-label">Experience</span>
+              <span class="detail-value">3.6+ Years</span>
+            </div>
+            <div class="detail">
+              <span class="detail-label">Location</span>
+              <span class="detail-value">Hyderabad, India</span>
+            </div>
+            <div class="detail">
+              <span class="detail-label">Education</span>
+              <span class="detail-value">B.Tech, MRIT</span>
+            </div>
+            <div class="detail">
+              <span class="detail-label">Availability</span>
+              <span class="detail-value">Freelance & Part-time</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Experience -->
+        <div class="experience-list fade-in">
+          <h3>Experience</h3>
+          <div class="exp-item">
+            <div class="exp-header">
+              <div>
+                <strong>Full Stack Engineer</strong>
+                <span class="exp-company">Vider Business Solutions</span>
+              </div>
+              <span class="exp-date">Apr 2024 — Present</span>
+            </div>
+          </div>
+          <div class="exp-item">
+            <div class="exp-header">
+              <div>
+                <strong>Junior React JS Developer</strong>
+                <span class="exp-company">Vider Business Solutions</span>
+              </div>
+              <span class="exp-date">Mar 2023 — Apr 2024</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <div class="container">
+        <h2 class="section-heading fade-in">Projects</h2>
+        <p class="section-sub fade-in">A selection of things I've built and shipped.</p>
+        <div class="projects-grid">
+
+          <!-- AtomAudit -->
+          <div class="project-card fade-in">
+            <div class="project-card-img project-img-audit">
+              <span class="badge-dotgrid"></span>
+              <span class="icon-badge"><i class="fa-solid fa-magnifying-glass-chart"></i></span>
+            </div>
+            <div class="project-card-body">
+              <h3>AtomAudit</h3>
+              <p>End-to-end automated financial audit platform. Tally REST integration, DuckDB/pandas data pipelines, RedVouch ledger mapping engine, and nginx/uvicorn scaling (214s → &lt;1s).</p>
+              <div class="tags">
+                <span>React</span><span>FastAPI</span><span>Python</span><span>DuckDB</span><span>AWS S3</span><span>Nginx</span>
+              </div>
+              <a href="https://test-redvouch.vider.in/" target="_blank" rel="noopener" class="project-link-inline" id="project-atomaudit-link">Visit Site →</a>
+            </div>
+          </div>
+
+          <!-- ATOM -->
+          <div class="project-card fade-in">
+            <div class="project-card-img project-img-atom">
+              <span class="badge-dotgrid"></span>
+              <span class="icon-badge"><i class="fa-solid fa-diagram-project"></i></span>
+            </div>
+            <div class="project-card-body">
+              <h3>ATOM</h3>
+              <p>Work management platform for CA professionals. Client tracking, task allocation, responsive dashboards, and pre-prod/prod database sync mechanisms.</p>
+              <div class="tags">
+                <span>React</span><span>TypeScript</span><span>NestJS</span><span>TypeORM</span><span>MySQL</span>
+              </div>
+              <a href="https://atom.vider.in/login" target="_blank" rel="noopener" class="project-link-inline" id="project-atom-link">Visit Site →</a>
+            </div>
+          </div>
+
+          <!-- ATOM Pro -->
+          <div class="project-card fade-in">
+            <div class="project-card-img project-img-atompro">
+              <span class="badge-dotgrid"></span>
+              <span class="icon-badge"><i class="fa-solid fa-robot"></i></span>
+            </div>
+            <div class="project-card-body">
+              <h3>ATOM Pro</h3>
+              <p>Automated document and tax sync from government Income Tax & GST portals. Custom crawlers, Docker migration, email alerts, and OneDrive cloud backups.</p>
+              <div class="tags">
+                <span>Node.js</span><span>NestJS</span><span>WebDriverIO</span><span>Docker</span><span>OneDrive</span>
+              </div>
+              <span class="project-badge-internal"><i class="fa-solid fa-lock"></i> Internal / Client Project</span>
+            </div>
+          </div>
+
+          <!-- Quantum -->
+          <div class="project-card fade-in">
+            <div class="project-card-img project-img-quantum">
+              <span class="badge-dotgrid"></span>
+              <span class="icon-badge"><i class="fa-solid fa-file-signature"></i></span>
+            </div>
+            <div class="project-card-body">
+              <h3>Quantum</h3>
+              <p>Multi-tenant SaaS platform for auto-drafting financial documents. Dynamic templates, automated reminder sequences, and granular document lifecycle tracking.</p>
+              <div class="tags">
+                <span>React</span><span>NestJS</span><span>TypeORM</span><span>MySQL</span><span>WebDriverIO</span>
+              </div>
+              <a href="https://quantum.vider.in/login" target="_blank" rel="noopener" class="project-link-inline" id="project-quantum-link">Visit Site →</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <div class="container">
+        <h2 class="section-heading fade-in">Skills</h2>
+        <p class="section-sub fade-in">Technologies I work with on a daily basis.</p>
+        <div class="skills-columns">
+          <div class="skill-group fade-in">
+            <h4><i class="fa-solid fa-code"></i> Frontend</h4>
+            <div class="skill-icon-grid">
+              <div class="skill-chip" style="--brand:#61DAFB"><span class="skill-icon"><i class="fa-brands fa-react"></i></span><span class="skill-name">React.js</span></div>
+              <div class="skill-chip" style="--brand:#764ABC"><span class="skill-icon"><i class="fa-solid fa-layer-group"></i></span><span class="skill-name">Redux</span></div>
+              <div class="skill-chip" style="--brand:#3178C6"><span class="skill-icon mono">TS</span><span class="skill-name">TypeScript</span></div>
+              <div class="skill-chip" style="--brand:#F7DF1E"><span class="skill-icon"><i class="fa-brands fa-square-js"></i></span><span class="skill-name">JavaScript</span></div>
+              <div class="skill-chip" style="--brand:#E34F26"><span class="skill-icon"><i class="fa-brands fa-html5"></i></span><span class="skill-name">HTML5</span></div>
+              <div class="skill-chip" style="--brand:#1572B6"><span class="skill-icon"><i class="fa-brands fa-css3-alt"></i></span><span class="skill-name">CSS3</span></div>
+              <div class="skill-chip" style="--brand:#007FFF"><span class="skill-icon mono">MUI</span><span class="skill-name">Material-UI</span></div>
+              <div class="skill-chip" style="--brand:#7952B3"><span class="skill-icon"><i class="fa-brands fa-bootstrap"></i></span><span class="skill-name">Bootstrap</span></div>
+            </div>
+          </div>
+          <div class="skill-group fade-in">
+            <h4><i class="fa-solid fa-server"></i> Backend</h4>
+            <div class="skill-icon-grid">
+              <div class="skill-chip" style="--brand:#339933"><span class="skill-icon"><i class="fa-brands fa-node-js"></i></span><span class="skill-name">Node.js</span></div>
+              <div class="skill-chip" style="--brand:#E0234E"><span class="skill-icon mono">N</span><span class="skill-name">NestJS</span></div>
+              <div class="skill-chip" style="--brand:#404040"><span class="skill-icon mono">Ex</span><span class="skill-name">Express.js</span></div>
+              <div class="skill-chip" style="--brand:#3776AB"><span class="skill-icon"><i class="fa-brands fa-python"></i></span><span class="skill-name">Python</span></div>
+              <div class="skill-chip" style="--brand:#009688"><span class="skill-icon mono">FA</span><span class="skill-name">FastAPI</span></div>
+              <div class="skill-chip" style="--brand:#E0234E"><span class="skill-icon mono">OR</span><span class="skill-name">TypeORM</span></div>
+              <div class="skill-chip" style="--brand:#4479A1"><span class="skill-icon"><i class="fa-solid fa-database"></i></span><span class="skill-name">MySQL</span></div>
+              <div class="skill-chip" style="--brand:#6b7280"><span class="skill-icon"><i class="fa-solid fa-plug"></i></span><span class="skill-name">REST APIs</span></div>
+            </div>
+          </div>
+          <div class="skill-group fade-in">
+            <h4><i class="fa-solid fa-wrench"></i> Tools</h4>
+            <div class="skill-icon-grid">
+              <div class="skill-chip" style="--brand:#F05032"><span class="skill-icon"><i class="fa-brands fa-git-alt"></i></span><span class="skill-name">Git</span></div>
+              <div class="skill-chip" style="--brand:#2496ED"><span class="skill-icon"><i class="fa-brands fa-docker"></i></span><span class="skill-name">Docker</span></div>
+              <div class="skill-chip" style="--brand:#FF9900"><span class="skill-icon"><i class="fa-brands fa-aws"></i></span><span class="skill-name">AWS S3</span></div>
+              <div class="skill-chip" style="--brand:#009639"><span class="skill-icon mono">Nx</span><span class="skill-name">Nginx</span></div>
+              <div class="skill-chip" style="--brand:#FFC44D"><span class="skill-icon mono">DB</span><span class="skill-name">DuckDB</span></div>
+              <div class="skill-chip" style="--brand:#150458"><span class="skill-icon mono">Pd</span><span class="skill-name">Pandas</span></div>
+              <div class="skill-chip" style="--brand:#EA5906"><span class="skill-icon mono">WD</span><span class="skill-name">WebDriverIO</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="container">
+        <h2 class="section-heading fade-in">Get in Touch</h2>
+        <p class="section-sub fade-in">Have a project, opportunity, or question? Let's connect.</p>
+        <div class="contact-layout">
+          <div class="contact-info fade-in">
+            <p>I'm currently open to freelance projects, part-time roles, and full-time developer positions. Feel free to reach out through the form or any of the channels below.</p>
+            <div class="contact-links">
+              <a href="mailto:lilenderpatel@gmail.com"><i class="fa-solid fa-envelope"></i> lilenderpatel@gmail.com</a>
+              <a href="tel:+919550139447"><i class="fa-solid fa-phone"></i> +91 9550139447</a>
+              <a href="https://www.linkedin.com/in/lilender-chinthala-b94497322/" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+            </div>
+          </div>
+          <div class="contact-form-wrapper fade-in">
+            <form id="contact-form" action="https://formspree.io/f/xnjkgvqq" method="POST">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name-input">Name</label>
+                  <input type="text" id="name-input" name="name" placeholder="Your name" required>
+                </div>
+                <div class="form-group">
+                  <label for="email-input">Email</label>
+                  <input type="email" id="email-input" name="email" placeholder="you@example.com" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="project-type">I'm looking for</label>
+                <select id="project-type" name="project_type">
+                  <option value="freelance">Freelance / Part-time Project</option>
+                  <option value="fulltime">Full-time Developer Role</option>
+                  <option value="contract">Contract Development</option>
+                  <option value="other">Just Saying Hello</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message-input">Message</label>
+                <textarea id="message-input" name="message" rows="4" placeholder="Tell me about your project..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" id="submit-btn">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+              <p class="form-msg" id="form-message"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-inner">
+      <p>&copy; 2026 Lilender Chinthala</p>
+      <div class="footer-links">
+        <a href="mailto:lilenderpatel@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        <a href="https://www.linkedin.com/in/lilender-chinthala-b94497322/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
